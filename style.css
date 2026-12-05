@@ -122,14 +122,18 @@ h1 {
 }
 
 .facts {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: max-content 1.5fr 1fr;
   gap: 16px 40px;
   margin: 32px 0 0;
   padding-top: 20px;
   border-top: 1px solid var(--line);
   font-size: 14px;
   line-height: 1.5;
+}
+
+.facts > div {
+  min-width: 0;
 }
 
 .facts dt {
@@ -139,6 +143,7 @@ h1 {
 .facts dd {
   margin: 0;
   font-weight: 600;
+  overflow-wrap: anywhere;
 }
 
 /* SECTION NAV */
@@ -184,9 +189,13 @@ h1 {
   flex: 999 1 480px;
   min-width: 0;
   padding: 0 56px;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
 }
 
 .section-body > p,
+.section-body > h2,
+.section-body > h3,
 .steps,
 .notes,
 .traits,
@@ -252,6 +261,15 @@ p {
   font-style: italic;
   font-size: 32px;
   line-height: 1.25;
+}
+
+.facts > div {
+  flex: 1 1 200px;
+  min-width: 0;
+}
+
+.facts dd {
+  overflow-wrap: anywhere;
 }
 
 /* ARTIFACT CAROUSEL */
@@ -480,6 +498,8 @@ sup a {
   margin: 2rem 0 0.5rem;
   padding: 0;
   border: none;
+  max-width: 700px;
+  overflow-wrap: anywhere;
 }
 
 .section-body h2 + h3 {
@@ -552,4 +572,9 @@ sup a {
   .pullquote {
     font-size: 26px;
   }
+
+  .facts {
+    grid-template-columns: 1fr;
+  }
+
 }

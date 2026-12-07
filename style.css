@@ -123,7 +123,7 @@ h1 {
 
 .facts {
   display: grid;
-  grid-template-columns: max-content 1.5fr 1fr;
+  grid-template-columns: 120px 1.5fr 1fr;
   gap: 16px 40px;
   margin: 32px 0 0;
   padding-top: 20px;
